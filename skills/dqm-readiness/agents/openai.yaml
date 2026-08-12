@@ -1,0 +1,4 @@
+interface:
+  display_name: "DQM Readiness"
+  short_description: "Valide demandas antes do desenvolvimento"
+  default_prompt: "Use $dqm-readiness para avaliar se esta demanda está pronta para iniciar o desenvolvimento."

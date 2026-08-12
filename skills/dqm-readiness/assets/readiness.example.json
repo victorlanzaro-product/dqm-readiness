@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "demandId": "DEM-001",
+  "title": "Notificação de vencimento",
+  "verdict": "APROVADO_COM_RESSALVAS",
+  "validation": "MECANICA",
+  "summary": "A demanda está clara; falta confirmar o responsável pelo monitoramento pós-entrega.",
+  "assessedAt": "2026-08-12",
+  "assessors": ["Produto", "Engenharia", "QA"],
+  "gates": [
+    {"id":"DQM-G01","name":"Problema e valor","status":"ADEQUADO","evidence":["demand.md#problema-e-resultado-esperado"],"reason":"Problema e resultado explícitos.","actions":[]},
+    {"id":"DQM-G02","name":"Atores e processo","status":"ADEQUADO","evidence":["demand.md#atores-e-processo"],"reason":"Atores e fluxo identificados.","actions":[]},
+    {"id":"DQM-G03","name":"História e escopo","status":"ADEQUADO","evidence":["demand.md#histórias"],"reason":"História verificável e escopo limitado.","actions":[]},
+    {"id":"DQM-G04","name":"Regras de negócio","status":"ADEQUADO","evidence":["demand.md#regras-de-negócio"],"reason":"Regras e exceções registradas.","actions":[]},
+    {"id":"DQM-G05","name":"Critérios e BDD","status":"ADEQUADO","evidence":["demand.md#critérios-de-aceite"],"reason":"Critérios observáveis com estratégia de prova.","actions":[]},
+    {"id":"DQM-G06","name":"Dependências, riscos e restrições","status":"ADEQUADO","evidence":["demand.md#dependências-e-riscos"],"reason":"Dependências têm responsáveis.","actions":[]},
+    {"id":"DQM-G07","name":"Estratégia de validação","status":"ADEQUADO","evidence":["demand.md#critérios-de-aceite"],"reason":"Cada critério declara prova.","actions":[]},
+    {"id":"DQM-G08","name":"Handoff e governança","status":"RESSALVA","evidence":[],"reason":"Responsável pelo monitoramento ainda não foi confirmado.","actions":[{"id":"ACT-001","description":"Confirmar responsável pelo monitoramento.","owner":"Produto","expectedEvidence":"Nome registrado na demanda","due":null}]}
+  ],
+  "assumptions": [],
+  "openQuestions": [{"id":"Q-001","text":"Quem acompanhará a métrica após a entrega?","blocking":false,"owner":"Produto"}],
+  "nextStep": "Pode seguir para especificação técnica; fechar ACT-001 antes da implantação."
+}
